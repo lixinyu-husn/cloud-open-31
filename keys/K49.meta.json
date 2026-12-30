@@ -1,0 +1,33 @@
+{
+  "key_id": "K49",
+  "generation": 1,
+  "salt": "a4ac2aa6ebf64c12410325a51c9082ff",
+  "owner_name": "mm",
+  "owner_uid": "2baa72b3-e314-4810-934d-13d8248bfd2d",
+  "base_fp": "c7a0eaf87543",
+  "server_repo": "lixinyu-husn/cloud-open-31",
+  "envelope": "keys/K49-gen1.enc",
+  "cron": "48 */2 * * *",
+  "concurrency_group": "eternal-K49",
+  "triad_group": "GLOBAL-ARBITER",
+  "triad_role": "ARBITER",
+  "peers": [
+    "K01",
+    "K04",
+    "K07",
+    "K10",
+    "K13",
+    "K16",
+    "K19",
+    "K22",
+    "K25",
+    "K28",
+    "K31",
+    "K34",
+    "K37",
+    "K40",
+    "K43",
+    "K46"
+  ],
+  "credential_status": "active"
+}
